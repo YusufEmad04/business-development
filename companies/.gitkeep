@@ -1,0 +1,2 @@
+# This folder holds private, per-company working data (planning-workspace/ + company-os/).
+# Its contents are gitignored; this file keeps the otherwise-empty folder tracked in git.

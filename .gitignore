@@ -1,0 +1,19 @@
+# --- Private, per-company working data -------------------------------------
+# Each company's planning-workspace/ and company-os/ live under companies/<name>/.
+# Keep the companies/ folder in the repo, but never commit its contents.
+/companies/*
+!/companies/.gitkeep
+
+# --- Build / tooling junk ---------------------------------------------------
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+# Excel lock files
+~$*.xlsx
+
+# --- Large media / stray recordings (keep the repo lean) --------------------
+*.mov
+*.mp4
+*.zip
